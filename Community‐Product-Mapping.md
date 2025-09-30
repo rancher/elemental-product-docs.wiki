@@ -2,10 +2,10 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [481](https://github.com/rancher/elemental-docs/pull/481) | | |
-| [480](https://github.com/rancher/elemental-docs/pull/480) | | |
-| [478](https://github.com/rancher/elemental-docs/pull/478) | | |
-| [477](https://github.com/rancher/elemental-docs/pull/477) | | |
+| [481](https://github.com/rancher/elemental-docs/pull/481) | [50](https://github.com/rancher/elemental-product-docs/pull/50) | |
+| [480](https://github.com/rancher/elemental-docs/pull/480) | [50](https://github.com/rancher/elemental-product-docs/pull/50) | |
+| [478](https://github.com/rancher/elemental-docs/pull/478) | [50](https://github.com/rancher/elemental-product-docs/pull/50) | |
+| [477](https://github.com/rancher/elemental-docs/pull/477) | [50](https://github.com/rancher/elemental-product-docs/pull/50) | |
 | [476](https://github.com/rancher/elemental-docs/pull/476) | [43](https://github.com/rancher/elemental-product-docs/pull/43) | |
 | [475](https://github.com/rancher/elemental-docs/pull/475) | [43](https://github.com/rancher/elemental-product-docs/pull/43) | |
 | [474](https://github.com/rancher/elemental-docs/pull/474) | [43](https://github.com/rancher/elemental-product-docs/pull/43) | |
@@ -16,3 +16,4 @@ The following table contains information about content added to and excluded fro
 | [469](https://github.com/rancher/elemental-docs/pull/469) | [37](https://github.com/rancher/elemental-product-docs/pull/37) | |
 | [468](https://github.com/rancher/elemental-docs/pull/468) | [37](https://github.com/rancher/elemental-product-docs/pull/37) | |
 | [466](https://github.com/rancher/elemental-docs/pull/466) | [37](https://github.com/rancher/elemental-product-docs/pull/37) | |
+| [464](https://github.com/rancher/elemental-docs/pull/464) | [50](https://github.com/rancher/elemental-product-docs/pull/50) | |
