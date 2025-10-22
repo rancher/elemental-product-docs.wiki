@@ -2,8 +2,8 @@ The following table contains information about content added to and excluded fro
 
 | Community PR | Product PR | Notes |
 | --- | --- | --- |
-| [483](https://github.com/rancher/elemental-docs/pull/483) | | To be |
-| [482](https://github.com/rancher/elemental-docs/pull/482) | | To be |
+| [483](https://github.com/rancher/elemental-docs/pull/483) | [61](https://github.com/rancher/elemental-product-docs/pull/61) | |
+| [482](https://github.com/rancher/elemental-docs/pull/482) | N/A | |
 | [481](https://github.com/rancher/elemental-docs/pull/481) | [50](https://github.com/rancher/elemental-product-docs/pull/50) | |
 | [480](https://github.com/rancher/elemental-docs/pull/480) | [50](https://github.com/rancher/elemental-product-docs/pull/50) | |
 | [478](https://github.com/rancher/elemental-docs/pull/478) | [50](https://github.com/rancher/elemental-product-docs/pull/50) | |
